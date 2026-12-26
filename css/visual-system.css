@@ -187,6 +187,13 @@
   padding-bottom: 0.5rem;
   padding-right: 0.25rem;
 }
+.composition--hero-showcase .frame__stage {
+  aspect-ratio: 1 / 1;
+}
+.composition--hero-showcase .frame__stage img {
+  object-fit: cover;
+  object-position: center;
+}
 .composition--hero-dual {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
